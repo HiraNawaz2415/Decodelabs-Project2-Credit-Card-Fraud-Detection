@@ -1,0 +1,23 @@
+{
+  "Logistic Regression": {
+    "best_params": {
+      "clf__C": 100,
+      "clf__penalty": "l2",
+      "clf__solver": "liblinear"
+    },
+    "cv_average_precision": 0.7528641411979482,
+    "cv_folds": 5
+  },
+  "Random Forest": {
+    "best_params": {
+      "clf__n_estimators": 150,
+      "clf__min_samples_split": 10,
+      "clf__min_samples_leaf": 2,
+      "clf__max_features": "sqrt",
+      "clf__max_depth": 16
+    },
+    "cv_average_precision": 0.8794986276820521,
+    "cv_folds": 3,
+    "n_iter": 8
+  }
+}

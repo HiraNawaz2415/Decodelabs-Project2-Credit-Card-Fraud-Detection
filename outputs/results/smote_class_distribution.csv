@@ -1,0 +1,3 @@
+Stage,Legitimate,Fraud
+Before SMOTE (train),227451,394
+After SMOTE (train),227451,227451

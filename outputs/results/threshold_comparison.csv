@@ -1,0 +1,5 @@
+Model,Threshold,Precision,Recall,F1-score,ROC-AUC,PR-AUC,TP,FP,FN,TN
+Logistic Regression,0.5,0.058,0.9184,0.109,0.971,0.7243,90,1463,8,55401
+Logistic Regression (tuned threshold),1.0,0.8333,0.8163,0.8247,0.971,0.7243,80,16,18,56848
+Random Forest,0.5,0.7119,0.8571,0.7778,0.9815,0.8598,84,34,14,56830
+Random Forest (tuned threshold),0.7318,0.8495,0.8061,0.8272,0.9815,0.8598,79,14,19,56850

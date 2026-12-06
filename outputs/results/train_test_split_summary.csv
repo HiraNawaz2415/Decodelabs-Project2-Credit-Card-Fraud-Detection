@@ -1,0 +1,3 @@
+Set,Rows,Legitimate,Fraud,Fraud %
+Train,227845,227451,394,0.1729
+Test,56962,56864,98,0.172
